@@ -51,7 +51,7 @@ def train_model(data: pd.DataFrame) -> Pipeline:
 
 def main() -> None:
     st.set_page_config(page_title="Titanic 生存預測", page_icon="🚢")
-    st.title("🚢 Titanic 生存預測")
+    st.title("🚢 Titanic 1202生存預測")
     st.write("輸入乘客資料，使用隨機森林模型估計生存可能性。")
 
     if not DATA_FILE.exists():
